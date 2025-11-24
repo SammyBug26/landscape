@@ -1,0 +1,24 @@
+header, nav{
+    max-width: 100%;
+    margin: auto;
+}
+main {
+    max-width: 1200px;
+    margin: auto;
+
+}
+
+/* NAVIGATION STUFF GOES HERE  */
+
+div.test {
+
+    section {
+        
+        grid-template-columns: 200px auto;
+        column-gap: 8px ;
+    } //end section
+} //end test
+
+.imgPt2 {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
